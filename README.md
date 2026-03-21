@@ -2,6 +2,8 @@
 
 Standalone paper repository for the PSVM work.
 
+Link: [docs/psvm.pdf](docs/psvm.pdf)
+
 This repo contains:
 
 - the main manuscript in [docs/paper-idea-problem-shaped-vms.md](docs/paper-idea-problem-shaped-vms.md)
